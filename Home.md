@@ -9,4 +9,4 @@ Här är de olika sidorna:
 - **Krav** (_Kundansvarig_) 
 - **Arkitektur** (_Arkitekt_)
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_) 
-- [**Test**](/jonaro00/II1302/wiki/Testplan) (_Testansvarig_)
+- [**Test**](/jonaro00/II1302/wiki/Test) (_Testansvarig_)
