@@ -1,2 +1,0 @@
-# Beskrivning 
-_Detta är acceptanstest planen för testerna av projektet Air Quality and Temperature. Syftet med dokumentet är att beskriva vilka testaktiviteter som ska genomföras och vem är ansvarig för de olika aktiviteterna. Testplan innehåller också en tidplan. Dokumentets målgrupp är examinator och de andra projektmedlemmar som är inblandade i projektet. Författare är Bashar Jamal Pati, testansvarig för projektet._
