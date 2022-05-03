@@ -18,6 +18,6 @@ Huvudmålet är att utveckla ett fungerande system som uppfyller kraven. Några 
 - **Projektplanering** (_Projektledare_)
 - **Vision** (_Kundansvarig_)
 - [**Krav**](/jonaro00/II1302/wiki/Krav) (_Kundansvarig_) 
-- [**Iteration#1**](/jonaro00/II1302/wiki/Iteration#1) (_Iteration #1_)
+- [**Iteration#1**](/jonaro00/II1302/wiki/Iteration#1) (_Iteration#1_)
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_) 
 - [**Test**](/jonaro00/II1302/wiki/Test) (_Testansvarig_)
