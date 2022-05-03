@@ -1,6 +1,13 @@
-Welcome to the II1302 wiki!
+Welcome to the Spafe Monitor!
+![](https://user-images.githubusercontent.com/102171209/166430504-dea80430-5dd3-43c8-a817-027d7ee5a799.jpeg)
+
 
 Detta är wikin för hur vi, grupp 5, genomför projektet i II1302, VT22.
+
+
+
+
+
 
 Här är de olika sidorna:
 
