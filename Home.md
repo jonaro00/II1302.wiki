@@ -13,7 +13,7 @@ Projektet ska även ge gruppen erfarenhet inom projekt och systemutveckling.
 ## Mål 
 Huvudmålet är att utveckla ett fungerande system som uppfyller kraven. Några delmål är: en fungerade sensormodul, integration med molnet samt fungerande webbgränssnitt.
 
-###Vid intresse av projektet titta vidare på länkar nedan:
+### Vid intresse av projektet titta vidare på länkar nedan:
 
 - **Projektplanering** (_Projektledare_)
 - **Vision** (_Kundansvarig_)
