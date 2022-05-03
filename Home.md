@@ -1,4 +1,4 @@
-Welcome to the Spafe Monitor!
+# Welcome to the Spafe Monitor!
 ![](https://user-images.githubusercontent.com/102171209/166430504-dea80430-5dd3-43c8-a817-027d7ee5a799.jpeg)
 
 
@@ -13,11 +13,10 @@ Projektet ska även ge gruppen erfarenhet inom projekt och systemutveckling.
 ## Mål 
 Huvudmålet är att utveckla ett fungerande system som uppfyller kraven. Några delmål är: en fungerade sensormodul, integration med molnet samt fungerande webbgränssnitt.
 
-### Vid intresse av projektet titta vidare på länkar nedan:
+### Iterations
 
-- **Projektplanering** (_Projektledare_)
-- **Vision** (_Kundansvarig_)
-- [**Krav**](/jonaro00/II1302/wiki/Krav) (_Kundansvarig_) 
-- [**Iteration#1**](https://github.com/jonaro00/II1302/wiki/Iteration-%231) (_Iteration#1_)
-- **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_) 
-- [**Test**](/jonaro00/II1302/wiki/Test) (_Testansvarig_)
+- [**Iteration #1**](https://github.com/jonaro00/II1302/wiki/Iteration-%231)
+- [**Iteration #2**](https://github.com/jonaro00/II1302/wiki/Iteration-%232)
+- [**Iteration #3**](https://github.com/jonaro00/II1302/wiki/Iteration-%233)
+- [**Iteration #4**](https://github.com/jonaro00/II1302/wiki/Iteration-%234)
+- [**Iteration #5**](https://github.com/jonaro00/II1302/wiki/Iteration-%235)
