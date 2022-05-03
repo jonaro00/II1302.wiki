@@ -13,7 +13,7 @@ Projektet ska även ge gruppen erfarenhet inom projekt och systemutveckling.
 ## Mål 
 Huvudmålet är att utveckla ett fungerande system som uppfyller kraven. Några delmål är: en fungerade sensormodul, integration med molnet samt fungerande webbgränssnitt.
 
-### Iterations
+## Iterations
 
 - [**Iteration #1**](https://github.com/jonaro00/II1302/wiki/Iteration-%231)
 - [**Iteration #2**](https://github.com/jonaro00/II1302/wiki/Iteration-%232)
